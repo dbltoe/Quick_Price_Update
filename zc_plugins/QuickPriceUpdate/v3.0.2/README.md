@@ -56,6 +56,13 @@ The download's `docs` folder goes further: `INSTALL.md` (installing, admin acces
 
 Questions and problem reports go in the Quick Price Update support thread (https://www.zen-cart.com/threads/207447?page=1#post-1347749) on the Zen Cart forum, which is also linked from the plugin's Plugin Manager panel. Please include your Zen Cart and PHP versions, and any `myDEBUG-` file from your store's `logs/` folder from that moment. Source and releases are on GitHub (https://github.com/dbltoe/Quick_Price_Update).
 
+## Donations
+
+This plugin is free. If it has saved you time or money, a donation is always welcome.
+
+- Donate to JEANDRET, who maintains this plugin: https://myzencartzone.com/index.php?main_page=page&id=215
+- Donate to Zen Cart, the free, open-source software this plugin runs on: https://www.zen-cart.com/donate
+
 ## Changelog
 
 See `CHANGELOG.md`. Version 3.0.2 replaces readme.html with this guide, opened from the ReadMe button in Plugin Manager.
