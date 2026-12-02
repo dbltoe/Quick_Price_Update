@@ -1,6 +1,6 @@
 # Quick Price Update
 
-Version 3.0.2 · Zen Cart 1.5.8a through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by My Zen Cart Host (dbltoe)
+Version 3.0.2 · Zen Cart 1.5.8a through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 Quick Price Update adds **Catalog > Quick Price Update** to your admin. Find the products you want, change their prices and quantities right in the table, and save every change with one button. No core files are changed, and there are no settings to set.
 

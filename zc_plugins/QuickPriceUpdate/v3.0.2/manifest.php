@@ -60,7 +60,7 @@ return [
         . 'in one table and save them all at once. A currency icon on Catalog > Categories/Products '
         . 'opens any product or category there. No core files are changed.'
         . $qpuLinks,
-    'pluginAuthor' => 'My Zen Cart Host (dbltoe)',
+    'pluginAuthor' => 'myZenCartZone.com (dbltoe)',
     // The Plugins Library ID: this is a new release of Quick Price Update,
     // https://www.zen-cart.com/plugins/quick-price-update-vb2338 (the listing held V2 before it).
     // Plugin Manager's "new version available" check keys on it.
