@@ -65,7 +65,7 @@ return [
     // https://www.zen-cart.com/plugins/quick-price-update-vb2338 (the listing held V2 before it).
     // Plugin Manager's "new version available" check keys on it.
     'pluginId' => 2338,
-    'zcVersions' => ['v158', 'v200', 'v210', 'v220', 'v230', 'v300'],
+    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.1.0', 'v2.2.0', 'v2.3.0', 'v3.0.0'],
     'changelog' => 'changelog.txt',
     'github_repo' => $qpuGithubUrl,
     'pluginGroups' => [],
