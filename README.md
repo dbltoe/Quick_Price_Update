@@ -1,6 +1,6 @@
 # Quick Price Update
 
-Version 3.0.2 · Zen Cart 1.5.8a through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
+Version 3.0.3 · Zen Cart 1.5.8a through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 Quick Price Update adds **Catalog > Quick Price Update** to your admin. Find the products you want, change their prices and quantities right in the table, and save every change with one button. No core files are changed, and there are no settings to set.
 
@@ -18,7 +18,7 @@ Quick Price Update adds **Catalog > Quick Price Update** to your admin. Find the
 
 ## Installing
 
-1. Unzip the package. Copy the `zc_plugins/QuickPriceUpdate` folder into your store's `zc_plugins/` folder, so you have `zc_plugins/QuickPriceUpdate/v3.0.2/manifest.php`.
+1. Unzip the package. Copy the `zc_plugins/QuickPriceUpdate` folder into your store's `zc_plugins/` folder, so you have `zc_plugins/QuickPriceUpdate/v3.0.3/manifest.php`.
 2. In your admin, go to **Modules > Plugin Manager**, select **Quick Price Update** and click **Install**.
 3. Open **Catalog > Quick Price Update**.
 
@@ -65,7 +65,7 @@ This plugin is free. If it has saved you time or money, a donation is always wel
 
 ## Changelog
 
-See `CHANGELOG.md`. Version 3.0.2 replaces readme.html with this guide, opened from the ReadMe button in Plugin Manager.
+See `CHANGELOG.md`. Version 3.0.3 adds Zen Cart 2.0.2, 2.1.1 and 2.2.3 to the list of supported versions.
 
 ## License
 
